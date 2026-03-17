@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply text-dark bg-light;
+    direction: rtl; /* Arabic RTL */
+  }
+}
+
+::selection {
+  background-color: #8B5A2B;
+  color: white;
+}
